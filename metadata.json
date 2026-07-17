@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Smart Waste ERP Platform",
+  "description": "Enterprise-grade total waste management ERP featuring CRM, fleet GPS tracking, route optimization, financial ledger, landfill weighbridge logs, recycling material recovery, and interactive AI forecasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
